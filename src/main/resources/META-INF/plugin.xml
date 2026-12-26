@@ -1,0 +1,82 @@
+<idea-plugin>
+    <id>com.tryouraitools.ai-coding-token-burn-meter</id>
+    <name>AI Coding Token Burn Meter &amp; Cost Guard</name>
+    <version>1.0.0</version>
+    <vendor email="support@tryouraitools.com" url="https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=jetbrains&amp;utm_medium=marketplace&amp;utm_campaign=token_burn_meter_jb">Flying Hippo Tech</vendor>
+
+    <description><![CDATA[
+        <p><b>Stop runaway $100-$400/mo AI coding bills with a 100% local zero-upload live token &amp; USD burn meter inside JetBrains IDEs.</b> Estimates multi-turn costs across Claude Sonnet ($3/1M), Claude Opus ($15/1M), GPT-4o ($2.50/1M), and Gemini 2.5 Pro ($1.25/1M).</p>
+        <p><b>Company card friendly:</b> Instant PDF/VAT receipt via Creem for 60-second expense reimbursement.</p>
+
+        <h3>Free Local Zero-Upload Meter &amp; Linter ($0)</h3>
+        <ul>
+            <li><b>Always-On Rules Bloat Detection</b>: flags oversized <code>.cursorrules</code>, <code>CLAUDE.md</code>, <code>AGENTS.md</code>, and <code>.windsurfrules</code> (&gt;2,500 tokens re-billed every turn).</li>
+            <li><b>Prompt-Cache Breaker Audit</b>: detects dynamic <code>Date.now()</code>, <code>Math.random()</code>, or <code>uuidv4()</code> inside system prompts that bust Anthropic/OpenAI prompt caching.</li>
+            <li><b>Bloated MCP Schema Minifier Preview</b>: surfaces heavy <code>mcp.json</code>/<code>tools.json</code> schemas and previews exact token &amp; monthly USD savings locally.</li>
+            <li><b>1-Click FinOps Export</b>: writes <code>.token-burn-audit/report.sarif.json</code> (SARIF 2.1.0) and <code>finops-report.md</code> locally.</li>
+        </ul>
+
+        <h3>Optional Pro FinOps &amp; CI Guardrails (Creem)</h3>
+        <ul>
+            <li><b>30-Day Starter Pass ($9 one-time for 30 days, no auto-renew)</b>: 30-day MCP &amp; FinOps Pass + SARIF CI report export.</li>
+            <li><b>Starter ($19/mo) / Annual Pro ($49/yr)</b>: recurring team MCP security &amp; token budget guardrails.</li>
+            <li><b>Hosted SecOps &amp; FinOps Pro ($49/mo)</b>: 15,000 live optimization checks/mo via <code>secops-api.tryouraitools.com</code>.</li>
+        </ul>
+
+        <p><a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">Get $9 Starter Pass (30d)</a> |
+           <a href="https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1">Starter ($19/mo)</a> |
+           <a href="https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv">Annual Pro ($49/yr)</a> |
+           <a href="https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw">FinOps Pro ($49/mo)</a></p>
+        <p><a href="https://tryouraitools.com/privacy">Privacy Policy</a></p>
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <ul>
+            <li>Initial JetBrains Marketplace release matching Open VSX v1.0.1 ruleset.</li>
+            <li>Local token &amp; 50-turn USD burn estimation across Claude, GPT-4o, and Gemini pricing models.</li>
+            <li>Detects prompt-cache breakers, oversized agent rules, and bloated MCP schemas with minification savings preview and <code>PasswordSafe</code> key storage.</li>
+        </ul>
+    ]]></change-notes>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="Token Burn Meter"
+                    anchor="right"
+                    factoryClass="com.tryouraitools.tokenburn.TokenBurnToolWindowFactory"/>
+        <notificationGroup id="Token Burn Meter" displayType="BALLOON"/>
+    </extensions>
+
+    <actions>
+        <group id="com.tryouraitools.tokenburn.ToolsGroup"
+               text="AI Coding Token Burn Meter &amp; Cost Guard"
+               description="Local token &amp; USD burn estimator, MCP schema minifier, and prompt-cache breaker audit"
+               popup="true">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+            <action id="com.tryouraitools.tokenburn.ScanWorkspace"
+                    class="com.tryouraitools.tokenburn.ScanWorkspaceAction"
+                    text="Audit Workspace Context &amp; Rules (Free Local)"
+                    description="Estimate token burn and catch bloated rules, MCP schemas, and cache breakers"/>
+            <action id="com.tryouraitools.tokenburn.MinifyPreview"
+                    class="com.tryouraitools.tokenburn.MinifyMcpAction"
+                    text="Preview MCP Schema Minification Savings"
+                    description="Calculate exact token and monthly USD savings across mcp.json / tools.json files"/>
+            <action id="com.tryouraitools.tokenburn.ExportReport"
+                    class="com.tryouraitools.tokenburn.ExportFinOpsAction"
+                    text="Export FinOps Report &amp; SARIF 2.1.0"
+                    description="Write .token-burn-audit/finops-report.md and report.sarif.json"/>
+            <action id="com.tryouraitools.tokenburn.OpenCalculator"
+                    class="com.tryouraitools.tokenburn.OpenCalculatorAction"
+                    text="Open Free Web MCP Token Calculator"
+                    description="Open tryouraitools.com/tools/mcp-token-calculator/ in browser"/>
+            <action id="com.tryouraitools.tokenburn.SaveKey"
+                    class="com.tryouraitools.tokenburn.SaveKeyAction"
+                    text="Save Pro License Key (PasswordSafe)"
+                    description="Store your Pro Bearer key or Creem Checkout ID securely in JetBrains PasswordSafe"/>
+            <action id="com.tryouraitools.tokenburn.CopyExpenseNote"
+                    class="com.tryouraitools.tokenburn.CopyExpenseNoteAction"
+                    text="Copy 60s Manager Expense Note (PDF/VAT Receipt)"
+                    description="Copy company-card reimbursement note with Creem PDF/VAT invoice links"/>
+        </group>
+    </actions>
+</idea-plugin>
