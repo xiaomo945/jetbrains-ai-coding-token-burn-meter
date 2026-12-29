@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.tryouraitools.ai-coding-token-burn-meter</id>
     <name>AI Coding Token Burn Meter &amp; Cost Guard</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <vendor email="support@tryouraitools.com" url="https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=jetbrains&amp;utm_medium=marketplace&amp;utm_campaign=token_burn_meter_jb">Flying Hippo Tech</vendor>
 
     <description><![CDATA[
@@ -19,19 +19,18 @@
         <h3>Optional Pro FinOps &amp; CI Guardrails (Creem)</h3>
         <ul>
             <li><b>30-Day Starter Pass ($9 one-time for 30 days, no auto-renew)</b>: 30-day MCP &amp; FinOps Pass + SARIF CI report export.</li>
-            <li><b>Starter ($19/mo) / Annual Pro ($49/yr)</b>: recurring team MCP security &amp; token budget guardrails.</li>
-            <li><b>Hosted SecOps &amp; FinOps Pro ($49/mo)</b>: 15,000 live optimization checks/mo via <code>secops-api.tryouraitools.com</code>.</li>
+            <li><b>90-Day Team Pass ($49 one-time, zero auto-renew)</b>: up to 5 devs, 15,000 live checks across 5 gateways including <code>secops-api.tryouraitools.com</code>.</li>
+            <li><b>Key Claim &amp; mcp.json</b>: activate via <a href="https://secops-api.tryouraitools.com/claim">secops-api.tryouraitools.com/claim</a>.</li>
         </ul>
 
-        <p><a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">Get $9 Starter Pass (30d)</a> |
-           <a href="https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1">Starter ($19/mo)</a> |
-           <a href="https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv">Annual Pro ($49/yr)</a> |
-           <a href="https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw">FinOps Pro ($49/mo)</a></p>
+        <p><a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">Get $9 Solo Pass (30d)</a> |
+           <a href="https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce">Get $49 Team Pass (90d, 5 devs)</a></p>
         <p><a href="https://tryouraitools.com/privacy">Privacy Policy</a></p>
     ]]></description>
 
     <change-notes><![CDATA[
         <ul>
+            <li><b>v1.0.1</b>: Aligned pricing metadata to $9 one-time 30d Solo Pass and $49 one-time 90d Team Pass (up to 5 devs, 15,000 calls, zero auto-renew, shared across 5 gateways); removed superseded recurring listings.</li>
             <li>Initial JetBrains Marketplace release matching Open VSX v1.0.1 ruleset.</li>
             <li>Local token &amp; 50-turn USD burn estimation across Claude, GPT-4o, and Gemini pricing models.</li>
             <li>Detects prompt-cache breakers, oversized agent rules, and bloated MCP schemas with minification savings preview and <code>PasswordSafe</code> key storage.</li>

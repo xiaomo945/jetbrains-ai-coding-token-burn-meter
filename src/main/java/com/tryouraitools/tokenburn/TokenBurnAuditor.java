@@ -19,18 +19,16 @@ public final class TokenBurnAuditor {
 
     public static final String CALCULATOR_URL = "https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=jetbrains&utm_medium=marketplace&utm_campaign=token_burn_meter_jb";
     public static final String STARTER_PASS_9_URL = "https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx";
-    public static final String STARTER_19_URL = "https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1";
-    public static final String ANNUAL_49_URL = "https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv";
-    public static final String FINOPS_PRO_49_URL = "https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw";
+    public static final String TEAM_PASS_49_URL = "https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce";
+    public static final String CLAIM_URL = "https://secops-api.tryouraitools.com/claim";
 
     public static final String MANAGER_EXPENSE_NOTE =
             "Subject: Expense Reimbursement - AI Coding Token Burn Meter & FinOps Guard ($9-$49)\n\n" +
             "Hi Manager,\n" +
             "I am using AI Coding Token Burn Meter & Cost Guard in our JetBrains IDE to prevent bloated agent rules, oversized MCP tool schemas, and prompt-cache breakers that inflate Claude/GPT bills:\n" +
             "- 30-Day Starter Pass ($9 one-time, no auto-renew): " + STARTER_PASS_9_URL + "\n" +
-            "- MCP Security & FinOps Starter ($19/mo): " + STARTER_19_URL + "\n" +
-            "- Annual Pro ($49/yr): " + ANNUAL_49_URL + "\n" +
-            "- Hosted SecOps & FinOps Pro ($49/mo, 15,000 live checks/mo): " + FINOPS_PRO_49_URL + "\n\n" +
+            "- 90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls, zero auto-renew): " + TEAM_PASS_49_URL + "\n" +
+            "- Key Claim & mcp.json: " + CLAIM_URL + "\n\n" +
             "Creem issues an instant PDF tax/VAT receipt at checkout for accounting.\n" +
             "Best regards,";
 
@@ -324,9 +322,8 @@ public final class TokenBurnAuditor {
         sb.append("\n---\n");
         sb.append("- **Free Web MCP Token Calculator**: ").append(CALCULATOR_URL).append("\n");
         sb.append("- **30-Day Starter Pass ($9 via Creem, no auto-renew)**: ").append(STARTER_PASS_9_URL).append("\n");
-        sb.append("- **Starter ($19/mo via Creem)**: ").append(STARTER_19_URL).append("\n");
-        sb.append("- **Annual Pro ($49/yr via Creem)**: ").append(ANNUAL_49_URL).append("\n");
-        sb.append("- **Hosted SecOps & FinOps Pro ($49/mo via Creem)**: ").append(FINOPS_PRO_49_URL).append("\n");
+        sb.append("- **90-Day Team Pass ($49 one-time via Creem, up to 5 devs, 15,000 calls, zero auto-renew)**: ").append(TEAM_PASS_49_URL).append("\n");
+        sb.append("- **Key Claim & mcp.json**: ").append(CLAIM_URL).append("\n");
         return sb.toString();
     }
 

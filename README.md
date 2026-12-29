@@ -11,6 +11,6 @@ Stop runaway $100-$400/mo AI coding bills with a **100% local zero-upload token 
 ## Links
 - Free Web MCP Token Calculator: https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=jetbrains&utm_medium=github&utm_campaign=token_burn_meter_jb
 - 30-Day Starter Pass ($9, no auto-renew): https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx
-- Starter ($19/mo): https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1
-- Annual Pro ($49/yr): https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv
-- Hosted SecOps & FinOps Pro ($49/mo): https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw
+- 90-Day Team Pass ($49 one-time, 5 devs, 15,000 calls, zero auto-renew): https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce
+- Key Claim & mcp.json: https://secops-api.tryouraitools.com/claim
+
