@@ -14,3 +14,7 @@ Stop runaway $100-$400/mo AI coding bills with a **100% local zero-upload token 
 - 90-Day Team Pass ($49 one-time, 5 devs, 15,000 calls, zero auto-renew): https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce
 - Key Claim & mcp.json: https://secops-api.tryouraitools.com/claim
 
+## Companion IDE Editions
+
+- **VS Code Marketplace**: [Install flyinghippo.ai-coding-token-burn-meter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.ai-coding-token-burn-meter)
+- **Open VSX (Cursor / Windsurf / VSCodium)**: [Install flyinghippo.ai-coding-token-burn-meter](https://open-vsx.org/extension/flyinghippo/ai-coding-token-burn-meter)
